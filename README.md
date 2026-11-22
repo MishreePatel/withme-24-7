@@ -96,6 +96,26 @@ WithMe 24/7 is an AI-powered personal safety application with incident-triggered
 - 📺 Sprint 2 video: https://youtu.be/0cblgx2zO4Q
 - 💼 LinkedIn post: https://lnkd.in/p/gu-6gn5Y
 
-**Next sprint:** Check-in and Wellbeing Journal feature
+## Sprint 3: Security Rules, Wellbeing Features, and Kid-in-Car Reminder
+
+WithMe 24/7 is an AI-powered personal safety application with incident-triggered wellbeing aftercare.
+
+**Client feedback addressed (5 of 5)**
+
+| # | Feedback | Status |
+|---|---|---|
+| 1 | Passwords at least 15 characters, with uppercase, lowercase, digit, and special character | Addressed |
+| 2 | Logo the same size and centered on every page | Addressed |
+| 3 | Three failed Log Ins lock the app for 5 minutes | Addressed |
+| 4 | Show the attempt count after each failed Log In (1 of 3, 2 of 3) | Addressed |
+| 5 | SOS countdown shows "seconds" under the number | Addressed |
+
+**Features added:** Wellbeing Journal, Safety Tips, Aftercare Check-in, and Kid-in-Car Reminder (repeats every 1, 5, or 10 minutes until the child is out of the car).
+
+**Testing:** 6 manual test cases on an iPhone (Expo Go) against a live Firebase project. All passed.
+
+**Links**
+- 📺 Sprint 3 video: https://youtu.be/QYgGJjvXCPg
+- 💼 LinkedIn post: https://lnkd.in/p/gzaYhZdx
 
 Built by Mishree Patel
