@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "WithMe 24/7",
+    "slug": "withme-24-7",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.withme247.app",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "WithMe 24/7 uses Face ID so you can sign in without typing your email and password.",
+        "NSLocationWhenInUseUsageDescription": "WithMe 24/7 uses your location to include it in an SOS message to your Trusted Circle."
+      }
+    },
+    "android": {
+      "package": "com.withme247.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-secure-store",
+      "expo-status-bar"
+    ]
+  }
+}
