@@ -118,4 +118,29 @@ WithMe 24/7 is an AI-powered personal safety application with incident-triggered
 - 📺 Sprint 3 video: https://youtu.be/QYgGJjvXCPg
 - 💼 LinkedIn post: https://lnkd.in/p/gzaYhZdx
 
+## Sprint 4: AI Chatbot and Schedule Reminders
+
+WithMe 24/7 is an AI-powered personal safety application with incident-triggered wellbeing aftercare.
+
+Sprint 4 adds an AI chatbot to WithMe 24/7 and responds to the client's Sprint 3 feedback. The chatbot is available from the Dashboard's AI button. It answers questions about the app, shows 911 and 988 right away when someone types an emergency, and sets weekly reminders from a photo of a child's pick-up and drop-off schedule. Those reminders open the Kid-in-Car Reminder page, where they can be viewed and deleted.
+
+**Client feedback addressed (8 of 8)**
+
+| # | Feedback | Status |
+|---|---|---|
+| 1 | Change font of Plan in HTA | Addressed |
+| 2 | Change arrangement of boxes in HTA | Addressed |
+| 3 | Change arrangement of boxes in FSM | Addressed |
+| 4 | Add extend arrow from Remove Contact to Trusted Circle | Addressed |
+| 5 | Add Developer: Update & Maintenance to Dashboard use case diagram | Addressed |
+| 6 | Add arrow from database to Save Reminder and Save Entry in Dashboard use case diagram | Addressed |
+| 7 | Add the word "diagram" next to Login Sequence on slides | Addressed |
+| 8 | Remove back arrows from FSM and add one under the box | Addressed |
+
+**Testing:** 6 manual test cases on an iPhone (Expo Go) against a live Firebase project. All passed.
+
+**Links**
+- 📺 Sprint 4 video: https://youtu.be/M1KiulIY4MA
+- 💼 LinkedIn post: https://lnkd.in/p/gyNugRgY
+
 Built by Mishree Patel
