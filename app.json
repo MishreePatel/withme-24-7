@@ -12,7 +12,7 @@
       "supportsTablet": true,
       "bundleIdentifier": "com.withme247.app",
       "infoPlist": {
-        "NSFaceIDUsageDescription": "WithMe 24/7 uses Face ID so you can sign in without typing your email and password.",
+        "NSFaceIDUsageDescription": "WithMe 24/7 asks for your device passcode so you can log in without typing your email and password.",
         "NSLocationWhenInUseUsageDescription": "WithMe 24/7 uses your location to include it in an SOS message to your Trusted Circle."
       }
     },
