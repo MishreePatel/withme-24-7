@@ -1,32 +1,26 @@
 # Running WithMe 24/7 locally
 
-This is the Sprint 1 build: Welcome, Login, Sign Up, and Forgot Password
-screens, wired together with navigation and Firebase Authentication.
+WithMe 24/7 is an AI-enabled, cross-platform personal safety application built with
+React Native, Expo and TypeScript. This is the Sprint 4 build. It was built and tested on an iPhone.
 
 ## 1. Install dependencies
 
 ```bash
-cd withme-24-7
+cd withme-24-7-repo
 npm install
 ```
 
-## 2. Connect your Firebase project
+## 2. Create your .env file
 
-1. Go to the [Firebase Console](https://console.firebase.google.com), create a project (or use an existing one).
-2. In **Authentication -> Sign-in method**, enable **Email/Password**.
-3. In **Project Settings -> General -> Your apps**, add a Web app and copy the config object.
-4. Open `src/firebase/config.ts` and replace the placeholder values:
+The keys are not stored in GitHub. Create a file named `.env` in the project folder
+(it is listed in `.gitignore`, so it is never uploaded) with these lines:
 
-```ts
-const firebaseConfig = {
-  apiKey: 'YOUR_API_KEY',
-  authDomain: 'YOUR_PROJECT_ID.firebaseapp.com',
-  projectId: 'YOUR_PROJECT_ID',
-  storageBucket: 'YOUR_PROJECT_ID.appspot.com',
-  messagingSenderId: 'YOUR_SENDER_ID',
-  appId: 'YOUR_APP_ID',
-};
-```
+**Firebase:** go to the [Firebase Console](https://console.firebase.google.com), create a
+project, enable **Email/Password** in Authentication -> Sign-in method, then add a Web app
+under Project Settings -> General -> Your apps and copy its values.
+
+**Gemini:** create an API key in [Google AI Studio](https://aistudio.google.com) for the
+AI-enabled helper. Without it, the rest of the app still works but the helper cannot answer.
 
 ## 3. Run the app
 
@@ -34,29 +28,31 @@ const firebaseConfig = {
 npx expo start
 ```
 
-Then press `a` for Android emulator, `i` for iOS simulator, or scan the QR
-code with the Expo Go app on your phone.
+Scan the QR code with the Expo Go app on your iPhone. Expo Go does not fully support
+notifications, so use a development build to test the Kid-in-Car reminders completely.
 
-## What's implemented (Sprint 1)
+## What is implemented (Sprint 4)
 
-- **Welcome screen** – app intro, routes to Sign Up or Login.
-- **Sign Up** – first name, last name, email, password, confirm password,
-  validation, show/hide password, creates a Firebase account, routes to
-  Login on success.
-- **Login** – email, password, show/hide password, "remember me" checkbox,
-  "forgot password" link, validation, signs in with Firebase.
-- **Forgot Password** – email input, sends a Firebase password-reset email,
-  confirmation state, back to Login.
-- **Navigation** – React Navigation native stack: Welcome -> Login / Sign Up
-  -> Forgot Password, with working back buttons on every screen except
-  Welcome.
+- **Welcome, Create Account, Log In, Forgot Password and Reset Password**, with Firebase
+  Authentication. The app locks for 5 minutes after 3 failed Log In attempts.
+- **Remember me**, with Log In by device passcode on the next visit.
+- **Dashboard** with the SOS button, the check-in reminder and quick actions.
+- **Trusted Circle**: add and delete the people to alert.
+- **SOS Alert**: a 5-second countdown, then a prepared message opens in Messages. The user must
+  press send; the app does not send it by itself.
+- **Check-in**: opens a prepared "I'm safe" message in Messages for the Trusted Circle.
+- **Wellbeing Journal**: private entries with a mood, saved on the phone.
+- **Safety Tips**: short guides in six topics.
+- **Aftercare Check-in**: a follow-up after an SOS alert, with reminders at 30 minutes,
+  24 hours and 3 days.
+- **Kid-in-Car Reminder**: repeating reminders every 1, 5 or 10 minutes, and a list of
+  scheduled reminders that can be deleted.
+- **AI-enabled helper**: a chat that answers questions about the app and sets weekly reminders
+  from a photograph of a pick-up and drop-off schedule. It uses the Gemini service.
 
-## Known TODOs for later sprints
+## Limits
 
-- No home/dashboard screen yet — after login there's nowhere to land. Sprint
-  2+ will add an authenticated stack with an `onAuthStateChanged` listener
-  at the root to route signed-in users automatically.
-- "Remember me" currently only toggles UI state; persistent session
-  handling is already covered by Firebase's AsyncStorage persistence
-  (`src/firebase/config.ts`), so this checkbox is a placeholder for a future
-  "stay signed in on this device vs. not" distinction.
+- No automatic detection of danger, no background sensing, and no Android testing.
+- The SOS alert and the Check-in only prepare a message; the user sends it.
+- The AI can misread handwriting, so the user checks the times before setting reminders.
+- The Gemini key is bundled in the app build, so change it after the project review.
